@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy | Iamcraft</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500&family=Source+Serif+4:wght@400;600&family=DM+Sans:wght@300;400;500&display=swap');
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'DM Sans', 'Noto Sans KR', sans-serif;
+            background: #f5f1eb;
+            color: #2e2a25;
+            line-height: 1.8;
+        }
+
+        .header {
+            padding: 28px 24px;
+            border-bottom: 1px solid rgba(125,114,105,0.12);
+            position: sticky;
+            top: 0;
+            background: #f5f1eb;
+            z-index: 10;
+        }
+
+        .header-inner {
+            max-width: 720px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .header a {
+            font-family: 'Source Serif 4', serif;
+            font-size: 18px;
+            font-weight: 600;
+            color: #2e2a25;
+            text-decoration: none;
+        }
+
+        .lang-toggle { display: flex; gap: 4px; }
+
+        .lang-btn {
+            background: none;
+            border: 1px solid rgba(46,42,37,0.1);
+            border-radius: 14px;
+            padding: 4px 12px;
+            font-size: 11px;
+            letter-spacing: 1px;
+            color: rgba(46,42,37,0.35);
+            cursor: pointer;
+            transition: all 0.2s ease;
+            font-family: 'DM Sans', sans-serif;
+        }
+
+        .lang-btn.active {
+            background: rgba(46,42,37,0.07);
+            color: #2e2a25;
+            border-color: rgba(46,42,37,0.2);
+        }
+
+        [data-lang] { display: none; }
+        [data-lang].show { display: inline; }
+        p [data-lang].show, li [data-lang].show, h1 [data-lang].show, h2 [data-lang].show { display: inline; }
+
+        .container { max-width: 720px; margin: 0 auto; padding: 48px 24px 80px; }
+
+        h1 { font-family: 'Source Serif 4', serif; font-size: 32px; font-weight: 600; margin-bottom: 8px; color: #2e2a25; }
+        .date { font-size: 13px; color: #7d7269; margin-bottom: 36px; }
+        h2 { font-family: 'Source Serif 4', serif; font-size: 20px; font-weight: 600; margin-top: 36px; margin-bottom: 12px; color: #2e2a25; }
+        p { font-size: 15px; color: #5c4a3a; margin-bottom: 14px; }
+
+        .apps-covered {
+            background: rgba(255,255,255,0.45);
+            border: 1px solid rgba(125,114,105,0.1);
+            border-radius: 12px;
+            padding: 16px 20px;
+            margin-bottom: 28px;
+            font-size: 14px;
+            color: #5c4a3a;
+        }
+        .apps-covered strong { color: #2e2a25; }
+
+        .footer { margin-top: 48px; padding-top: 24px; border-top: 1px solid rgba(125,114,105,0.12); text-align: center; }
+        .footer a { font-size: 12px; color: #7d7269; text-decoration: none; margin: 0 12px; }
+        .footer a:hover { color: #4a7c59; }
+        .footer-copy { font-size: 11px; color: #a09587; margin-top: 12px; }
+
+        @media (max-width: 480px) { h1 { font-size: 26px; } .container { padding: 32px 18px 60px; } }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <div class="header-inner">
+            <a href="index.html">Iamcraft</a>
+            <div class="lang-toggle">
+                <button class="lang-btn active" id="btn-en" onclick="setLang('en')">EN</button>
+                <button class="lang-btn" id="btn-ko" onclick="setLang('ko')">KR</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="container">
+        <h1>
+            <span data-lang="en" class="show">Privacy Policy</span>
+            <span data-lang="ko">개인정보처리방침</span>
+        </h1>
+        <p class="date">
+            <span data-lang="en" class="show">Effective Date: February 16, 2026 · Last Updated: December 1, 2026</span>
+            <span data-lang="ko">시행일: 2026년 2월 16일 · 최종 수정일: 2026년 12월 1일</span>
+        </p>
+
+        <div class="apps-covered">
+            <span data-lang="en" class="show"><strong>Applies to:</strong> Core 1, A Moment of Stillness (정적의 시간), Punch Cat (각성 한 방), PetMic, The Sense of Moment (찰나의 감각), One Line Library, Meet &amp; Keep, 5 Second Miracle, My Health Timeline</span>
+            <span data-lang="ko"><strong>적용 대상:</strong> Core 1, 정적의 시간, 각성 한 방 (Punch Cat), PetMic, 찰나의 감각, One Line Library, Meet &amp; Keep, 5초의 기적, My Health Timeline</span>
+        </div>
+
+        <p>
+            <span data-lang="en" class="show">Iamcraft ("we," "our," or "us") operates mobile applications. This Privacy Policy explains how we handle your information when you use our apps.</span>
+            <span data-lang="ko">Iamcraft("회사")는 모바일 애플리케이션을 운영합니다. 본 개인정보처리방침은 앱 사용 시 정보 처리 방식을 설명합니다.</span>
+        </p>
+
+        <h2><span data-lang="en" class="show">1. Information We Collect</span><span data-lang="ko">1. 수집하는 정보</span></h2>
+        <p>
+            <span data-lang="en" class="show">Iamcraft does not collect your personal app records. Records are stored on your device. My Health Timeline and One Line Library also support optional private iCloud sync.</span>
+            <span data-lang="ko">Iamcraft는 개인 앱 기록을 수집하지 않습니다. 기록은 기기에 저장되며 My Health Timeline과 One Line Library는 개인 iCloud 동기화도 지원합니다.</span>
+        </p>
+        <p>
+            <span data-lang="en" class="show">Specifically, we do not collect: names, email addresses, location data, health information, photos, contacts, or any other personal information.</span>
+            <span data-lang="ko">구체적으로, 이름, 이메일, 위치정보, 건강정보, 사진, 연락처 등 어떠한 개인정보도 수집하지 않습니다.</span>
+        </p>
+
+        <h2><span data-lang="en" class="show">2. App-Specific Data</span><span data-lang="ko">2. 앱별 데이터</span></h2>
+        <p>
+            <span data-lang="en" class="show"><strong>Core 1</strong> — Habit data, check-in records, tree names, and settings are stored locally on your device.</span>
+            <span data-lang="ko"><strong>Core 1</strong> — 습관 데이터, 체크인 기록, 나무 이름, 설정은 기기에만 저장됩니다.</span>
+        </p>
+        <p>
+            <span data-lang="en" class="show"><strong>A Moment of Stillness</strong> — Breathing session records, pattern settings, and calendar data are stored locally on your device.</span>
+            <span data-lang="ko"><strong>정적의 시간</strong> — 호흡 세션 기록, 패턴 설정, 달력 데이터는 기기에만 저장됩니다.</span>
+        </p>
+        <p>
+            <span data-lang="en" class="show"><strong>Punch Cat</strong> — Screen time awareness data, character affection levels, and notification preferences are stored locally on your device. The app uses on-device screen time APIs and does not transmit any usage data externally.</span>
+            <span data-lang="ko"><strong>각성 한 방</strong> — 스크린 타임 인식 데이터, 캐릭터 호감도, 알림 설정은 기기에만 저장됩니다. 앱은 기기 내 스크린 타임 API를 사용하며 어떤 사용 데이터도 외부로 전송하지 않습니다.</span>
+        </p>
+        <p>
+            <span data-lang="en" class="show"><strong>PetMic</strong> — Voice recordings, photos, videos, pet profiles, and health diary entries are stored locally on your device. Voice recording and speech recognition are processed entirely on-device. No audio, image, or video data is transmitted externally.</span>
+            <span data-lang="ko"><strong>PetMic</strong> — 음성 녹음, 사진, 영상, 반려동물 프로필, 건강 일지 항목은 기기에만 저장됩니다. 음성 녹음 및 음성 인식은 기기 내에서만 처리됩니다. 어떤 음성, 이미지, 영상 데이터도 외부로 전송되지 않습니다.</span>
+        </p>
+        <p>
+            <span data-lang="en" class="show"><strong>The Sense of Moment</strong> — Color selections, optional words, and pattern data are stored locally on your device. If you use voice input, speech recognition is processed on-device and no audio data is transmitted externally.</span>
+            <span data-lang="ko"><strong>찰나의 감각</strong> — 색상 선택, 단어 입력, 패턴 데이터는 기기에만 저장됩니다. 음성 입력 사용 시 음성 인식은 기기 내에서 처리되며 어떤 음성 데이터도 외부로 전송되지 않습니다.</span>
+        </p>
+
+        <p id="my-health-timeline">
+        <span data-lang="en" class="show"><strong>My Health Timeline</strong> — Health entries and attachments are stored in the app. They can sync through Apple CloudKit to your private iCloud account. Iamcraft cannot access those records. If you export a password-protected backup, you choose where to save it.</span>
+        <span data-lang="ko"><strong>My Health Timeline</strong> — 건강 기록과 첨부파일은 앱에 저장됩니다. Apple CloudKit을 통해 개인 iCloud 계정으로 동기화할 수 있습니다. Iamcraft는 해당 기록에 접근할 수 없습니다. 비밀번호로 보호된 백업을 내보낼 경우 저장 위치는 사용자가 선택합니다.</span>
+        </p>
+
+        <h2><span data-lang="en" class="show">3. Notifications</span><span data-lang="ko">3. 알림</span></h2>
+        <p>
+            <span data-lang="en" class="show">Some of our apps use local notifications to remind you of habits, breathing sessions, or screen time. These notifications are scheduled entirely on your device and do not involve any server communication.</span>
+            <span data-lang="ko">일부 앱은 습관, 호흡 세션, 스크린 타임을 알려주기 위해 로컬 알림을 사용합니다. 이 알림은 기기에서만 예약되며 서버 통신이 발생하지 않습니다.</span>
+        </p>
+
+        <h2><span data-lang="en" class="show">4. Data Storage</span><span data-lang="ko">4. 데이터 저장</span></h2>
+        <p>
+            <span data-lang="en" class="show">Iamcraft does not operate servers that store your app records. Uninstalling the app removes local records. Synced iCloud records and exported backups can remain after uninstalling.</span>
+            <span data-lang="ko">Iamcraft는 앱 기록을 저장하는 자체 서버를 운영하지 않습니다. 앱을 삭제하면 기기의 기록이 삭제됩니다. iCloud에 동기화한 기록과 내보낸 백업은 앱을 삭제한 뒤에도 남을 수 있습니다.</span>
+        </p>
+
+        <h2><span data-lang="en" class="show">5. Third-Party Services</span><span data-lang="ko">5. 제3자 서비스</span></h2>
+        <p>
+            <span data-lang="en" class="show">We do not use analytics tools or advertising networks. Apple provides private iCloud sync for My Health Timeline and One Line Library. Payments are processed exclusively through the Apple App Store, and we do not have access to your payment information.</span>
+            <span data-lang="ko">분석 도구와 광고 네트워크를 사용하지 않습니다. Apple은 My Health Timeline과 One Line Library의 개인 iCloud 동기화를 제공합니다. 결제는 Apple App Store를 통해서만 처리되며, 결제 정보에 접근하지 않습니다.</span>
+        </p>
+
+        <h2><span data-lang="en" class="show">6. Children's Privacy</span><span data-lang="ko">6. 아동 개인정보</span></h2>
+        <p>
+            <span data-lang="en" class="show">Our apps are intended for users aged 13 and older. Our apps do not knowingly collect information from children under 13. Since the apps do not collect any personal information, no special data processing occurs for any age group.</span>
+            <span data-lang="ko">앱은 만 13세 이상 사용자를 대상으로 합니다. 만 13세 미만 아동의 정보를 의도적으로 수집하지 않습니다. 앱이 개인정보를 수집하지 않으므로 어떤 연령대에도 별도의 데이터 처리가 발생하지 않습니다.</span>
+        </p>
+
+        <h2><span data-lang="en" class="show">7. Your Rights</span><span data-lang="ko">7. 사용자 권리</span></h2>
+        <p>
+            <span data-lang="en" class="show">You can remove local records by uninstalling the app. Manage synced records in iCloud and delete exported backups where you saved them.</span>
+            <span data-lang="ko">앱을 삭제하면 기기의 기록을 지울 수 있습니다. 동기화한 기록은 iCloud에서 관리하고 내보낸 백업은 저장한 위치에서 삭제할 수 있습니다.</span>
+        </p>
+
+        <h2><span data-lang="en" class="show">8. International Users</span><span data-lang="ko">8. 해외 사용자</span></h2>
+        <p>
+            <span data-lang="en" class="show">Your records are stored on your device. Optional iCloud sync is subject to Apple’s iCloud terms and privacy policy.</span>
+            <span data-lang="ko">기록은 기기에 저장됩니다. 선택 사항인 iCloud 동기화에는 Apple의 iCloud 약관과 개인정보 처리방침이 적용됩니다.</span>
+        </p>
+
+        <h2><span data-lang="en" class="show">9. Changes to This Policy</span><span data-lang="ko">9. 방침 변경</span></h2>
+        <p>
+            <span data-lang="en" class="show">We may update this Privacy Policy from time to time. Changes will be reflected by updating the "Last Updated" date. Your continued use of our apps after changes constitutes acceptance of the modified policy.</span>
+            <span data-lang="ko">본 방침은 수시로 업데이트될 수 있습니다. 변경 사항은 "최종 수정일" 업데이트로 반영됩니다. 변경 후 앱을 계속 사용하면 수정된 방침에 동의하는 것으로 간주합니다.</span>
+        </p>
+
+        <h2><span data-lang="en" class="show">10. Contact Us</span><span data-lang="ko">10. 문의</span></h2>
+        <p>
+            <span data-lang="en" class="show">If you have any questions about this Privacy Policy, please contact us at <a href="mailto:support@iamcraft.co" style="color:#4a7c59;">support@iamcraft.co</a></span>
+            <span data-lang="ko">본 방침에 대한 문의는 <a href="mailto:support@iamcraft.co" style="color:#4a7c59;">support@iamcraft.co</a>로 연락해 주세요.</span>
+        </p>
+
+        <div class="footer">
+            <div>
+                <a href="index.html">Home</a>
+                <a href="terms.html">Terms of Service</a>
+                <a href="mailto:support@iamcraft.co">Contact</a>
+            </div>
+            <p class="footer-copy">&copy; 2026 Iamcraft. All rights reserved.</p>
+        </div>
+    </div>
+
+    <script>
+        function setLang(lang) {
+            document.querySelectorAll('[data-lang]').forEach(function(el) {
+                el.classList.toggle('show', el.dataset.lang === lang);
+            });
+            document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+            document.getElementById('btn-ko').classList.toggle('active', lang === 'ko');
+            document.documentElement.lang = lang;
+            try { localStorage.setItem('iamcraft-language', lang); } catch {}
+        }
+        var savedLanguage;
+        try { savedLanguage = localStorage.getItem('iamcraft-language'); } catch {}
+        setLang(['en', 'ko'].includes(savedLanguage) ? savedLanguage : (navigator.language.startsWith('ko') ? 'ko' : 'en'));
+    </script>
+</body>
+</html>
